@@ -1,0 +1,12 @@
+SitHappens Freeware License
+Copyright (c) 2026 Ventrex. All rights reserved to the extent protected by applicable law.
+
+Permission is granted to download, install and use official, unmodified SitHappens releases free of charge for personal and internal organizational use, including commercial workplaces. Internal deployment copies and necessary backup copies are permitted.
+
+Except where mandatory law or applicable third-party licenses permit otherwise, you may not sell, sublicense, publicly redistribute, modify, rebrand, or distribute derivative versions of the proprietary application without prior written permission. You may not remove ownership notices or misrepresent the origin of the application. Reverse engineering is prohibited only to the extent permitted by applicable law.
+
+Sharing links to official releases is encouraged. Third-party components remain subject to their own licenses; nothing here restricts rights granted by those licenses. GitHub's applicable terms govern use of the public repository.
+
+The software is provided as is, without warranties to the extent permitted by law. Liability is limited to the extent permitted by law. Mandatory consumer rights remain unaffected. The software is not medical advice.
+
+No ownership of third-party components is claimed.

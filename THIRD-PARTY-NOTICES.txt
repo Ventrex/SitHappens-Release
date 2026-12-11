@@ -1,0 +1,3 @@
+SitHappens uses third-party components including MediaPipe, NumPy, Pillow, pystray, CustomTkinter and darkdetect. Their respective licenses apply independently of the SitHappens freeware license.
+
+This is a preliminary inventory, not a complete license notice. Before distributing an installer, the maintainer must include the actual license texts, notices, model licenses and transitive dependency notices required by the packaged build.
